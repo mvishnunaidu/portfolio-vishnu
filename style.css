@@ -607,6 +607,13 @@ html[data-theme="dark"] .footer { background: var(--bg-soft); }
   
   .hero-inner{ grid-template-columns: 1fr; text-align:left !important; gap: 20px !important; }
   .hero-desc{ margin-left:0 !important; margin-right:0 !important; }
+  .hero-tag{
+    max-width: calc(100vw - 32px);
+    padding: 8px 14px;
+    font-size: 0.78rem;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
   .hero-actions{ justify-content:flex-start !important; gap: 8px !important; flex-wrap: nowrap !important; overflow-x: auto; padding-bottom: 4px; }
   .hero-actions .btn { padding: 8px 12px !important; font-size: 0.85rem !important; white-space: nowrap; }
   .about-bento-top{ grid-template-columns: 1fr; }
@@ -674,6 +681,7 @@ html[data-theme="dark"] .footer { background: var(--bg-soft); }
     align-items: flex-start !important; 
     height: auto !important;
     min-height: 100vh !important;
+    min-height: 100svh !important;
   }
   .hero-inner { gap: 20px !important; margin-top: 20px !important; }
   .hero-desc { margin-bottom: 16px !important; font-size: 0.88rem !important; line-height: 1.5 !important; }
@@ -732,7 +740,8 @@ html[data-theme="dark"] .footer { background: var(--bg-soft); }
   
   /* Contact section compaction */
   .contact-info-col { gap: 8px !important; padding-top: 12px !important; }
-  .contact-actions { gap: 12px !important; }
+  .contact-actions { gap: 12px !important; width: 100%; }
+  .contact-actions .btn { padding: 12px 14px !important; font-size: 0.84rem !important; overflow-wrap: anywhere; }
   .contact-desc { margin-bottom: 12px !important; font-size: 0.7rem !important; line-height: 1.25 !important; }
   .contact-layout { gap: 16px !important; text-align: left !important; }
   .contact-form { padding: 20px 16px !important; gap: 12px !important; border-radius: 16px !important; }
@@ -754,7 +763,12 @@ html[data-theme="dark"] .footer { background: var(--bg-soft); }
   .hero-visual{ min-height: 320px; }
   .photo-ring{ width:220px; height:220px; }
   .orbit-icon{ width:44px; height:44px; padding:10px; }
-  .oi-1{ left:2%; } .oi-3{ right:2%; } .oi-4{ right:0%; } .oi-2{ left:0%; }
+  .oi-1{ left:2%; } .oi-3{ right:2%; } .oi-4{ right:0%; } .oi-2{ left:0%; } .oi-5{ bottom: 12%; right: 4%; }
+}
+@media (max-width: 1120px) and (min-width: 901px){
+  .about-bento-row-1, .about-bento-row-2 { gap: 36px; }
+  .about-bento-row-1 { margin-bottom: 56px; }
+  .hero-inner { gap: 36px; }
 }
 @media (max-width: 520px){
   .journey-stats{ grid-template-columns: 1fr 1fr; }

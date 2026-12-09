@@ -303,7 +303,7 @@
         /* Mobile Responsive Adjustments */
         @media (max-width: 480px) {
             .card-3d {
-                max-width: 320px;
+                max-width: calc(100vw - 32px);
             }
 
             .card-container {
@@ -316,8 +316,6 @@
                 height: 30px;
                 border-width: 2px;
             }
-
-
 
             @keyframes loadCardContainerMobile {
                 0% {
@@ -332,16 +330,10 @@
             }
         }
 
-        @media (max-width: 450px) {
-            .card-3d {
-                max-width: 350px !important;
-            }
-        }
-
         /* iPhone and small screens */
         @media (max-width: 375px) {
             .card-3d {
-                max-width: 280px;
+                max-width: calc(100vw - 24px);
             }
 
             .card-container::after {
