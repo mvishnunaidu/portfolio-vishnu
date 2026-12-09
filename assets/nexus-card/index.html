@@ -11,7 +11,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="../ele/v_logo.png" />
     <title>Nexus Card | Dynamic Portfolio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-    <link rel="stylesheet" href="/assets/css/card-style.css">
+    <link rel="stylesheet" href="../css/card-style.css">
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
         /* Custom CSS Variables for theming */
@@ -62,18 +62,6 @@
             max-width: 430px;
             min-height: 100%;
         }
-
-
-        /* .loading-skeleton {
-            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
-            background-size: 200% 100%;
-            animation: loading 1.5s infinite;
-        } */
-
-        /* @keyframes loading {
-            0% { background-position: 200% 0; }
-            100% { background-position: -200% 0; }
-        } */
 
         .fade-in {
             animation: fadeIn 0.6s ease-in-out;
@@ -381,7 +369,7 @@
 
     <!-- Navigation -->
     <div class="card-navigation">
-        <a href="/index.html" class="nav-btn">
+        <a href="../../index.html" class="nav-btn">
             <i class="fas fa-arrow-left"></i>
             <span>Back to Portfolio</span>
         </a>
@@ -452,42 +440,7 @@
         </div>
     </div>
 
-    <!-- <script src="/assets/js/card-manager.js"></script> -->
     <script>
-
-        //         const style = document.createElement('style');
-        // style.textContent = `
-        //     @keyframes grid-move {
-        //         0% { transform: translate(0, 0); }
-        //         100% { transform: translate(50px, 50px); }
-        //     }
-
-        //     @keyframes glow-pulse {
-        //         0%, 100% { 
-        //             box-shadow: 
-        //                 0 0 20px 8px #6366f140,
-        //                 0 0 40px 12px #6366f120,
-        //                 inset 0 1px 0 rgba(255, 255, 255, 0.1);
-        //         }
-        //         50% { 
-        //             box-shadow: 
-        //                 0 0 30px 10px #6366f160,
-        //                 0 0 60px 15px #6366f130,
-        //                 inset 0 1px 0 rgba(255, 255, 255, 0.2);
-        //         }
-        //     }
-
-        //     .card-3d {
-        //         animation: glow-pulse 4s ease-in-out infinite;
-        //     }
-
-        //     .card-3d:hover {
-        //         animation-play-state: paused;
-        //     }
-        // `;
-        // document.head.appendChild(style);
-
-
         // Configuration and state management
         let config = {};
         let isLoaded = false;
@@ -508,7 +461,7 @@
         // Load configuration
         async function loadConfig() {
             try {
-                const response = await fetch('/assets/config/card-config.json');
+                const response = await fetch('../config/card-config.json');
                 config = await response.json();
                 applyTheme();
                 populateCard();
@@ -746,19 +699,11 @@
                 const mouseX = e.clientX / window.innerWidth;
                 const mouseY = e.clientY / window.innerHeight;
 
-                const banner = document.getElementById('bannerIage'); // bannerImage
+                const banner = document.getElementById('bannerImage');
                 if (banner) {
                     banner.style.transform = `translate(${mouseX * 5}px, ${mouseY * 3}px) scale(1.05)`;
                 }
             });
-        }
-
-        // Image error handling
-        function handleImageError(img) {
-            img.onerror = () => {
-                img.style.background = 'linear-gradient(45deg, #333, #555)';
-                img.alt = 'Image not found';
-            };
         }
 
         // Initialize on page load

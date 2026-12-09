@@ -1,8 +1,8 @@
-<h1 align="center">Vishnu Vardhan Naidu — Portfolio</h1>
+<h1 align="center">Muchinthala Vishnu Vardhan Naidu — Portfolio</h1>
 
 <p align="center">
-  A single-page portfolio & digital business card, carefully crafted for an ML / GenAI Engineer fresher profile. <br>
-  Built with <b>Pure HTML, CSS, and JS</b> — no build step, no framework, just lightning-fast performance and clean aesthetics. ✨
+  A modern, responsive personal portfolio &amp; interactive 3D digital contact card for an <b>AI/ML, GenAI &amp; Software Engineering</b> graduate.<br>
+  Built with <b>Pure HTML5, CSS3, and Vanilla JavaScript</b> — zero build step, fast load times, and clean UI/UX.
 </p>
 
 <div align="center">
@@ -12,78 +12,95 @@
 
 <div align="center">
 
-  [![Netlify Status](https://api.netlify.com/api/v1/badges/your-site-id/deploy-status)](https://app.netlify.com/sites/your-site-name/deploys)
-  [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](https://opensource.org/licenses/MIT)
+  [![Live Site](https://img.shields.io/badge/Live-Portfolio-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white)](https://mvishnunaidu.github.io/portfolio-vishnu/)
   [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Glossary/HTML5)
   [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
   [![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+  [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+  [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 
 </div>
 
 <hr />
 
-## 🌟 Key Features
+## Highlights
 
-- 🌗 **True Dark Mode:** Seamless toggle with a glowing sun/moon animation that respects your system preference and remembers your choice.
-- 🎨 **Modern Aesthetics:** Vibrant gradients (Purple → Blue → Cyan), glassmorphism effects, and soft glowing elements.
-- 🚀 **Nexus Card Integration:** A standalone, shareable digital business card (`nexus-card.html`) with an interactive 3D tilt-on-hover effect.
-- 📱 **Fully Responsive:** Flawless experience from a 390px phone to a 1440px ultrawide, with specialized iOS/Safari fixes.
-- ⚛️ **Live Skill Orbit:** Profile photo encircled by floating tech-stack icons that elegantly orbit around the hero section.
+- **Light & Dark Theme Toggle:** Smooth theme switching with session persistence and system preference detection.
+- **Bento Grid About & Tech Stack:** Showcases education (B.Tech CSE, CGPA 8.19/10), focus areas, and categorized skills across Languages, Backend APIs, AI/ML & GenAI, and Cloud/Tools.
+- **Experience Timeline:** Highlights internships at **ThopsTech Career Solutions** (AI & Machine Learning Intern) and **Talent Trek E-Learning** (Data Science Intern).
+- **Filterable Project Showcase:** Interactive category filtering (**All**, **Web Dev**, **AI & ML**) featuring **SolarNet Pro** and **Multi-Agent Research Assistant**, plus full-stack & frontend builds.
+- **Interactive 3D Nexus Card:** Standalone shareable digital business card (`assets/nexus-card/index.html`) powered by `assets/config/card-config.json` with 3D tilt, parallax, and ripple effects.
+- **Responsive Design:** Adapted for desktop, tablet, and mobile viewports with smooth scroll-reveal animations and downloadable resume (`assets/vishnu_resume.pdf`).
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack Featured
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,python,tensorflow,pytorch,docker,aws,git,github&perline=10" />
+    <img src="https://skillicons.dev/icons?i=python,js,html,css,fastapi,flask,mysql,docker,git,github&perline=10" alt="Tech Stack Icons" />
   </a>
 </div>
 
+- **Languages:** Python, SQL, JavaScript, HTML5, CSS3
+- **Backend & APIs:** FastAPI, Flask, REST API Design, Pytest, Postman
+- **AI/ML & GenAI:** Generative AI & LLMs, LangChain, RAG & AI Agents, FAISS, Machine Learning, Scikit-learn, XGBoost, Pandas, NumPy
+- **Databases & DevOps:** MySQL, Docker, Render, AWS (Basics), Git & GitHub
+
 ---
 
-## 📂 Project Structure
+## Featured Projects
 
-```bash
+| Project | Description | Core Stack |
+| :--- | :--- | :--- |
+| **SolarNet Pro** | Full-stack ML web app predicting solar radiation with Random Forest & XGBoost, Flask REST API, multi-layer fallback, and Chart.js visualizations. | `Python`, `Flask`, `Random Forest`, `XGBoost`, `REST API`, `Chart.js` |
+| **Multi-Agent Research Assistant** | 4-agent RAG pipeline (Planner, Researcher, Summarizer, Report Generator) with FAISS vector ingestion, 4-provider LLM fallback, and Pytest suite deployed on Render. | `Python`, `FastAPI`, `LangChain`, `FAISS`, `Pytest`, `Render` |
+| **Student Management System** | Full-stack role-based student management system with JWT-secured APIs and normalized MySQL schema. | `Python`, `Django`, `DRF`, `MySQL`, `JWT`, `REST API` |
+| **Personal Portfolio Website** | Responsive portfolio & 3D Nexus contact card built with pure HTML5, CSS3, and Vanilla JavaScript. | `HTML5`, `CSS3`, `JavaScript`, `Responsive UI`, `GitHub` |
+
+---
+
+## Project Structure
+
+```text
 vishnu-portfolio/
-├── index.html                  # 🌐 Main portfolio page
-├── style.css                   # 💅 Design system, layout, animations, theming
-├── script.js                   # ⚙️ Typed text, theme toggle, scroll reveal, mobile nav
-└── assets/                     # 📦 Static resources
-    ├── nexus-card/             # 📇 Standalone shareable digital business card
-    │   └── index.html
-    ├── vishnu_resume.pdf       # 📄 Downloadable résumé
-    ├── img/                    # 🖼️ Images (Profile & Logos)
-    └── projects/               # 💻 Project screenshots
+├── index.html                      # Main portfolio page
+├── style.css                       # Design system, layout, responsive & theme styles
+├── script.js                       # Typed animations, theme toggle, scroll reveal & filters
+├── README.md                       # Project documentation
+└── assets/
+    ├── vishnu_resume.pdf           # Downloadable resume
+    ├── config/
+    │   └── card-config.json        # Configuration for the 3D Nexus digital card
+    ├── css/
+    │   └── card-style.css          # Styles for the Nexus card
+    ├── ele/                        # Nexus card banner, profile & logo assets
+    ├── fonts/                      # Local woff2 font asset
+    ├── img/                        # Portfolio profile photo & brand logo
+    ├── nexus-card/
+    │   └── index.html              # Standalone 3D digital contact card
+    └── projects/                   # Project preview screenshots
 ```
 
 ---
 
-## 🎨 Customizing & Editing Content
+## Local Development
 
-Ready to make it yours? It's easy!
+Clone the repository and serve it with any static server:
 
-1. 📝 **Text & Content**: Open `index.html` — everything is neatly commented.
-2. 🖌️ **Colors & Theme**: Jump into `style.css` and tweak the CSS variables under `:root` (Light Mode) and `html[data-theme="dark"]` (Dark Mode).
-3. 🔗 **Project Links**: Search for `View source ↗` in `index.html` and replace with your actual repository URLs.
-4. 📇 **Nexus Card**: Edit the `.links` section directly inside `assets/nexus-card/index.html`.
+```bash
+git clone https://github.com/mvishnunaidu/portfolio-vishnu.git
+cd portfolio-vishnu
+python -m http.server 8000
+```
 
----
-
-## 🚀 Deployment
-
-Deploying is literally drag-and-drop:
-
-- Just drag this folder into [Netlify Drop](https://app.netlify.com/drop) or link your GitHub repo to Vercel/Netlify.
-- `index.html` is your main entry point.
-- **Pro Tip:** Share `your-site.com/assets/nexus-card/index.html` directly as your digital business card on LinkedIn, Linktree, or email signatures!
+Then open `http://localhost:8000` in your browser (and `http://localhost:8000/assets/nexus-card/index.html` for the 3D contact card).
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=7C3AED&height=100&section=footer" width="100%" />
-</div>
+## Contact
 
-<p align="center">
-  <i>Developed with ❤️ by Vishnu Vardhan Naidu</i>
-</p>
+- **Email:** [mvishnunaidu7@gmail.com](mailto:mvishnunaidu7@gmail.com)
+- **LinkedIn:** [linkedin.com/in/vishnu-muchinthala](https://www.linkedin.com/in/vishnu-muchinthala)
+- **GitHub:** [github.com/mvishnunaidu](https://github.com/mvishnunaidu)
+- **Linktree:** [linktr.ee/mvishnunaidu7](https://linktr.ee/mvishnunaidu7)

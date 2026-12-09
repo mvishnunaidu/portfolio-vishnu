@@ -181,7 +181,8 @@
       }
 
       projectCards.forEach(card => {
-        if(filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+        const categories = (card.getAttribute('data-category') || '').split(/\s+/);
+        if(filterValue === 'all' || categories.includes(filterValue)) {
           card.style.display = '';
         } else {
           card.style.display = 'none';
